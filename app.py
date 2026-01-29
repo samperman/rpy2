@@ -13,7 +13,7 @@ from rpy2.robjects.conversion import localconverter
 from rpy2.robjects.packages import importr
 from rpy2.robjects.lib import grdevices
 
-from shiny import App, reactive, render, ui
+from shiny import App, render, ui
 
 # Import R packages
 ggplot2 = importr("ggplot2")
